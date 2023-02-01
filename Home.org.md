@@ -50,7 +50,7 @@ pxledit Dotfiles
 
 
 
-Auto-Installer:`my dot & package choice `
+# Auto-Installer:`my dot & package choice `
 ```shell
 sudo curl -LO https://raw.githubusercontent.com/pxledit/dotfile/main/installscript ; bash installscript
 ```
@@ -70,7 +70,12 @@ sudo curl -LO https://raw.githubusercontent.com/pxledit/dotfile/main/installscri
 [raw view](https://gist.githubusercontent.com/Mahmud11507/5ce8cdeb322aa0465e26adefc22fb4df/raw/94b9052455851631b20d492126e982e420c926bb/x.aur-list.pkg)
 
 
-<div align="center"> TODO  </div>
+<div align="center">
+
+
+ # TODO 
+
+ </div>
   
   
   ***
@@ -94,11 +99,11 @@ sudo curl -LO https://raw.githubusercontent.com/pxledit/dotfile/main/installscri
 
 #### Screenshot
 
-`polybar`
+# `polybar`
 > ![polybar](https://github.com/Pxledit/resources/blob/main/screenshot/2full.png)
-`startpage`
+# `startpage`
 > ![startpage](https://github.com/Pxledit/resources/blob/main/screenshot/braveinterface.png)
-`nofetch`
+# `nofetch`
 > ![neofetch](https://github.com/Pxledit/resources/blob/main/screenshot/neofetch.png)
-`rofi search theme`
+# `rofi search theme`
 > ![rofi search theme](https://github.com/Pxledit/resources/blob/main/screenshot/rofi-theme.png)
